@@ -57,7 +57,7 @@ export const availableBuses: BusAvailability[] = [
 
     busNumber: "HT-101",
    driverPhone:'03554329249',
-    company: "Gilgit Tours",
+    company: "Haikal Tours",
 
     route: "Islamabad → Hunza",
 
@@ -94,7 +94,7 @@ export const availableBuses: BusAvailability[] = [
 
     busNumber: "HT-205",
 
-    company: "Gilgit Tours",
+    company: "Haikal Tours",
 
     route: "Islamabad → Gilgit",
 
@@ -135,7 +135,7 @@ export const availableBuses: BusAvailability[] = [
 
     busNumber: "HT-310",
 
-    company: "Gilgit Tours",
+    company: "Haikal Tours",
 
     route: "Lahore → Islamabad",
 

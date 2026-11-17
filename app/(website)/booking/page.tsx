@@ -820,7 +820,7 @@ async function handleViewSeats(bus: Bus) {
               </div>
 
               <span className="text-sm font-bold text-teal-100">
-                Gilgit Transport
+                Haikal Transport
               </span>
 
             </div>

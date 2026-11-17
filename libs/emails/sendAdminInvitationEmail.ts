@@ -27,11 +27,11 @@ export async function sendAdminInvitationEmail(
   const result = await resend.emails.send({
     from:
       process.env.RESEND_FROM_EMAIL ||
-      "Gilgit Tours <updates@updates.inselvolt.de>",
+      "Haikal Tours <updates@updates.inselvolt.de>",
 
     to: data.email,
 
-    subject: "You're invited to Gilgit Tours Admin",
+    subject: "You're invited to Haikal Tours Admin",
 
     html: `
 <!DOCTYPE html>
@@ -158,7 +158,7 @@ export async function sendAdminInvitationEmail(
     "
   >
     You have been invited to become an administrator
-    of GILGIT Tours.
+    of Haikal Tours.
   </p>
 
   <table
@@ -287,7 +287,7 @@ export async function sendAdminInvitationEmail(
       font-weight:900;
     "
   >
-    Gilgit Tours Admin
+    Haikal Tours Admin
   </div>
 
   <div

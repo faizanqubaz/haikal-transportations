@@ -17,7 +17,7 @@ export default function Footer() {
 
             <div>
               <div className="font-bold">
-                Gilgit
+                Haikal
               </div>
 
               <div className="text-xs tracking-[0.3em] text-teal-400">
@@ -123,7 +123,7 @@ export default function Footer() {
 
           <div className="space-y-3 text-sm text-gray-400">
             <p>Phone: +92 XXX XXXXXXX</p>
-            <p>Email: info@gilgittours.com</p>
+            <p>Email: info@haikaltours.com</p>
             <p>Pakistan</p>
           </div>
         </div>
